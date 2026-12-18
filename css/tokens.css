@@ -1,0 +1,27 @@
+/* Design tokens: paper-neutral ramp, school green, and one terracotta accent */
+@font-face{font-family:"Instrument Sans";font-weight:400;font-style:normal;font-display:swap;src:url("../assets/fonts/instrument-sans-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:500;font-style:normal;font-display:swap;src:url("../assets/fonts/instrument-sans-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:600;font-style:normal;font-display:swap;src:url("../assets/fonts/instrument-sans-latin-600-normal.woff2") format("woff2")}
+
+:root{
+  --page:#f6f7f3;
+  --card:#fffdf8;
+  --raised:#ecefe8;
+  --line:rgb(22 33 28 / .1);
+  --line-strong:rgb(22 33 28 / .2);
+  --text:#16211c;
+  --text-2:#47544d;
+  --muted:#5f6b64;
+  --brand:#174b3a;
+  --brand-press:#0f3a2c;
+  --brand-soft:#e2ece4;
+  --brand-on:#d5e2da;
+  --route:#b94b19;
+  --route-soft:#edc5a4;
+  --danger:#a13f18;
+  --r-s:8px;
+  --r-m:12px;
+  --r-l:16px;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --shadow:0 8px 24px rgb(22 33 28 / .08);
+}

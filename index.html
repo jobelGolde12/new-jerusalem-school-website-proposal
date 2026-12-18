@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f3">
+  <meta name="description" content="A website development proposal for New Jerusalem School, Inc. in Bulan, Sorsogon: a clear school website, online admission inquiries and an administrator dashboard.">
+  <title>New Jerusalem School, Inc.: Website proposal by Jobel V. Golde</title>
+  <link rel="icon" href="assets/icons/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+  <script src="assets/vendor/motion.js" defer></script>
+  <script src="js/inquiry.js" defer></script>
+  <script src="js/motion.js" defer></script>
+  <script src="js/print.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="topbar">
+    <a class="identity" href="#main">
+      <img src="assets/icons/mark.svg" alt="" width="32" height="32">
+      <span><strong>New Jerusalem School, Inc.</strong><small>Website development proposal</small></span>
+    </a>
+    <div class="topbar-end">
+      <span>Prepared for the school administration</span>
+      <button class="btn btn-secondary btn-small" type="button" data-print>Save as PDF</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1 data-enter>A school website that answers parents before they ask</h1>
+        <p class="lede" data-enter>New Jerusalem School, Inc. has a public address and landline, but research found no verified official website. A dedicated site can give families in Bulan one clear place to learn about Kindergarten to Grade 6, ask about admission and follow school announcements.</p>
+        <div class="actions" data-enter>
+          <a class="btn btn-primary" href="#admission">Try the inquiry sample</a>
+          <button class="btn btn-secondary" type="button" data-print>Print proposal</button>
+        </div>
+      </div>
+
+      <figure class="hero-figure" data-enter>
+        <div class="hero-visual">
+          <svg class="campus" viewBox="0 0 560 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a small school building near the sea, with a path leading to its entrance">
+            <defs>
+              <mask id="pathMask" maskUnits="userSpaceOnUse" x="0" y="0" width="560" height="520">
+                <path id="pathReveal" d="M24 292C96 286 128 248 190 242S266 252 286 262" fill="none" stroke="#fff" stroke-width="10"/>
+              </mask>
+            </defs>
+            <circle cx="448" cy="98" r="42" fill="#edc5a4"/>
+            <path d="M0 214C92 196 168 198 234 210S396 216 560 188V520H0Z" fill="#d5e2d7"/>
+            <path d="M0 262C112 224 228 228 336 256S484 266 560 236V520H0Z" fill="#c6d8c7"/>
+            <path d="M0 214C92 196 168 198 234 210S396 216 560 188" fill="none" stroke="#174b3a" stroke-opacity=".16" stroke-width="1.5"/>
+            <g stroke="#174b3a" stroke-linejoin="round">
+              <rect x="190" y="166" width="180" height="96" fill="#faf7ef" stroke-width="2"/>
+              <path d="M172 168 280 102 388 168Z" fill="#174b3a"/>
+              <path d="M246 168v-40c0-18 14-30 34-30s34 12 34 30v40Z" fill="#faf7ef" stroke-width="2"/>
+              <path d="M252 162v-33c0-13 12-23 28-23s28 10 28 23v33Z" fill="#e8efe7" stroke-width="1.5"/>
+              <circle cx="280" cy="128" r="8" fill="#c9571f" stroke="none"/>
+              <rect x="204" y="188" width="26" height="30" rx="1" fill="#d5e2d7" stroke-width="1.5"/>
+              <path d="M217 188v30M204 203h26" fill="none" stroke-width="1.5"/>
+              <rect x="330" y="188" width="26" height="30" rx="1" fill="#d5e2d7" stroke-width="1.5"/>
+              <path d="M343 188v30M330 203h26" fill="none" stroke-width="1.5"/>
+              <rect x="246" y="190" width="26" height="30" rx="1" fill="#d5e2d7" stroke-width="1.5"/>
+              <path d="M259 190v30M246 205h26" fill="none" stroke-width="1.5"/>
+              <rect x="288" y="190" width="26" height="30" rx="1" fill="#d5e2d7" stroke-width="1.5"/>
+              <path d="M301 190v30M288 205h26" fill="none" stroke-width="1.5"/>
+              <rect x="266" y="228" width="28" height="34" rx="1" fill="#174b3a" stroke-width="1.5"/>
+              <path d="M262 264h36v7h-44v-7ZM254 271h52" fill="#faf7ef" stroke-width="1.5"/>
+              <path d="M412 262V124" fill="none" stroke-width="2"/>
+              <path d="M412 126h44l-10 11 10 11h-44Z" fill="#c9571f" stroke="none"/>
+              <rect x="232" y="238" width="96" height="16" rx="2" fill="#174b3a" stroke="none"/>
+              <text x="280" y="250" text-anchor="middle" font-family="Instrument Sans, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#fffdf8" stroke="none">NJS</text>
+            </g>
+            <g>
+              <path d="M468 266v-66" fill="none" stroke="#6f5a45" stroke-width="7" stroke-linecap="round"/>
+              <path d="M468 212c-26-6-38-28-28-48 22 2 38 20 38 42M470 222c24-8 36-28 28-48-22 4-36 20-38 40" fill="#5d846b"/>
+              <circle cx="470" cy="194" r="39" fill="#3f6a55"/>
+              <circle cx="440" cy="210" r="24" fill="#4f7960"/>
+              <circle cx="497" cy="208" r="25" fill="#35604b"/>
+            </g>
+            <g>
+              <path d="M96 272v-42" fill="none" stroke="#6f5a45" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="96" cy="218" r="26" fill="#5d846b"/>
+              <circle cx="78" cy="230" r="16" fill="#4f7960"/>
+            </g>
+            <path d="M-20 420C54 356 134 334 202 310S270 278 286 262L302 276C276 312 204 338 146 370S54 424 22 470Z" fill="#f4efe2"/>
+            <path d="M24 292C96 286 128 248 190 242S266 252 286 262" fill="none" stroke="#c9571f" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="7 9" mask="url(#pathMask)"/>
+            <circle cx="24" cy="292" r="8" fill="#fffdf8" stroke="#174b3a" stroke-width="4"/>
+            <rect x="278" y="254" width="16" height="16" rx="2" fill="#c9571f"/>
+          </svg>
+
+          <div class="preview-card">
+            <div class="preview-bar">
+              <span class="preview-brand"><img src="assets/icons/mark.svg" alt="" width="22" height="22">New Jerusalem School, Inc.</span>
+              <span class="preview-label">Proposed homepage</span>
+            </div>
+            <div class="preview-body">
+              <p class="preview-place">Bulan, Sorsogon</p>
+              <p class="preview-title">Kindergarten to Grade 6</p>
+              <p class="preview-text">Admission steps, school updates and contact details in one place.</p>
+              <div class="preview-actions">
+                <span class="preview-cta">Admission information</span>
+                <span class="preview-link">Contact the office</span>
+              </div>
+              <ol class="grade-track" aria-label="Grade levels from Kindergarten to Grade 6">
+                <li>K</li><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+        <figcaption class="caption">Illustrative homepage preview. This is not the school's current website.</figcaption>
+      </figure>
+
+      <ul class="hero-points">
+        <li><strong>Built for parents</strong>Clear answers on a phone or computer</li>
+        <li><strong>Focused on K–6</strong>Kindergarten through Grade 6 only</li>
+        <li><strong>Easy for the office</strong>Announcements and inquiries in one dashboard</li>
+      </ul>
+    </section>
+
+    <section class="section" id="opportunity" data-reveal>
+      <div class="section-head">
+        <h2>Parents look for a school before they call</h2>
+        <p>A parent who searches for New Jerusalem School may find business directories or similarly named schools in other towns. An official website can make the Bulan campus easy to recognize and easy to contact.</p>
+      </div>
+      <div class="triple">
+        <article>
+          <h3>Be found correctly</h3>
+          <p>State the school's full name, Bulan address, K–6 levels and contact details in one place.</p>
+        </article>
+        <article>
+          <h3>Answer admission questions</h3>
+          <p>Publish requirements and steps so families know what to prepare before they message or visit.</p>
+        </article>
+        <article>
+          <h3>Keep families informed</h3>
+          <p>Share activities, achievements, Foundation Day news, graduation updates and reminders for parents.</p>
+        </article>
+      </div>
+      <div class="finding">
+        <span class="finding-mark" aria-hidden="true"></span>
+        <div>
+          <strong>Identity check</strong>
+          <p>Several schools in the Philippines are named New Jerusalem School. This proposal is only for the campus at 204 Z. Asuncion Street, Zone III, Bulan, Sorsogon. It is not for the schools in Quezon City or Lopez, Quezon.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="snapshot" data-reveal>
+      <div class="section-head">
+        <h2>75 learners, and a reason to be easier to find</h2>
+        <p>Public DepEd-based data for SY 2024–2025 shows 75 learners from Kindergarten to Grade 6. Enrollment fell from 89 the year before, a drop of 14 learners or 16%. A website will not solve enrollment alone, but it can remove one barrier: parents not finding accurate information.</p>
+      </div>
+      <div class="snapshot">
+        <div class="snapshot-copy">
+          <dl class="figures">
+            <div><dt>Total learners</dt><dd>75</dd></div>
+            <div><dt>Boys</dt><dd>39</dd></div>
+            <div><dt>Girls</dt><dd>36</dd></div>
+            <div class="figure-change"><dt>Change vs. prior year</dt><dd>−16%</dd></div>
+          </dl>
+          <p>Grade 4 is the largest group with 14 learners. Kindergarten follows with 13, then Grades 2 and 6 with 12 each.</p>
+          <p class="fine">SY 2024–2025 figure from a DepEd-based school profile, data as of 25 October 2025. This is not a verified December 2026 enrollment count.</p>
+        </div>
+        <div class="card chart-card">
+          <div class="chart-head">
+            <div><h3>Learners by grade level</h3><p>SY 2024–2025 · 75 learners</p></div>
+            <span class="chart-key"><i aria-hidden="true"></i>Orange marks Grade 6</span>
+          </div>
+          <table class="chart-table">
+            <caption class="sr-only">Reported learners by grade level for SY 2024–2025. Kindergarten 13, Grade 1: 7, Grade 2: 12, Grade 3: 8, Grade 4: 14, Grade 5: 9, Grade 6: 12. Total 75.</caption>
+            <colgroup><col class="col-grade"><col><col class="col-split split-col"><col class="col-split split-col"></colgroup>
+            <thead>
+              <tr><th scope="col">Grade</th><th scope="col">Learners</th><th scope="col" class="split-col">Boys</th><th scope="col" class="split-col">Girls</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Kindergarten</th><td><div class="bar-cell"><span class="bar" aria-hidden="true"><i class="bar-fill" style="--value:81.25%"></i></span><span class="bar-num">13</span></div></td><td class="split-col">8</td><td class="split-col">5</td></tr>
+              <tr><th scope="row">Grade 1</th><td><div class="bar-cell"><span class="bar" aria-hidden="true"><i class="bar-fill" style="--value:43.75%"></i></span><span class="bar-num">7</span></div></td><td class="split-col">4</td><td class="split-col">3</td></tr>
+              <tr><th scope="row">Grade 2</th><td><div class="bar-cell"><span class="bar" aria-hidden="true"><i class="bar-fill" style="--value:75%"></i></span><span class="bar-num">12</span></div></td><td class="split-col">5</td><td class="split-col">7</td></tr>
+              <tr><th scope="row">Grade 3</th><td><div class="bar-cell"><span class="bar" aria-hidden="true"><i class="bar-fill" style="--value:50%"></i></span><span class="bar-num">8</span></div></td><td class="split-col">3</td><td class="split-col">5</td></tr>
+              <tr><th scope="row">Grade 4</th><td><div class="bar-cell"><span class="bar" aria-hidden="true"><i class="bar-fill" style="--value:87.5%"></i></span><span class="bar-num">14</span></div></td><td class="split-col">7</td><td class="split-col">7</td></tr>
+              <tr><th scope="row">Grade 5</th><td><div class="bar-cell"><span class="bar" aria-hidden="true"><i class="bar-fill" style="--value:56.25%"></i></span><span class="bar-num">9</span></div></td><td class="split-col">5</td><td class="split-col">4</td></tr>
+              <tr><th scope="row">Grade 6</th><td><div class="bar-cell"><span class="bar" aria-hidden="true"><i class="bar-fill end" style="--value:75%"></i></span><span class="bar-num">12</span></div></td><td class="split-col">7</td><td class="split-col">5</td></tr>
+            </tbody>
+            <tfoot>
+              <tr><th scope="row">Total</th><td><div class="bar-cell"><span class="bar-total">All grade levels</span><span class="bar-num">75</span></div></td><td class="split-col">39</td><td class="split-col">36</td></tr>
+            </tfoot>
+          </table>
+          <p class="caption">Source: DepEd-based school profile for New Jerusalem School, Bulan, Sorsogon.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="admission" data-reveal>
+      <div class="section-head">
+        <h2>An admission inquiry parents can finish at home</h2>
+        <p>Instead of starting with an empty chat message, parents choose a grade level and share the details the office needs. The sample below shows the experience. It does not send or save data.</p>
+      </div>
+      <div class="admission">
+        <aside class="admission-note">
+          <div>
+            <h3>A complete first message, with fewer follow-ups</h3>
+            <p>The form asks only for what the school office needs to respond well. In the live site, each preview would become a real inquiry and notify the assigned staff member.</p>
+          </div>
+          <ol class="path-list">
+            <li><span>Step 1</span><strong>Choose a grade</strong><small>Kindergarten or Grade 1 to Grade 6</small></li>
+            <li><span>Step 2</span><strong>Share contact details</strong><small>Parent or guardian, learner and a reliable reply channel</small></li>
+            <li><span>Step 3</span><strong>Get a reference</strong><small>The office receives the inquiry and replies with next steps</small></li>
+          </ol>
+          <p class="fine">Demo form only. There is no live submission, email notification or database in this proposal page.</p>
+        </aside>
+
+        <div class="card inquiry-card">
+          <form id="inquiryForm" novalidate>
+            <div class="form-head">
+              <h3>Enrollment inquiry preview</h3>
+              <p>Fields marked required must be filled in.</p>
+            </div>
+            <div class="form-grid">
+              <div class="field">
+                <label for="parentName">Parent or guardian name <span aria-hidden="true">*</span></label>
+                <input id="parentName" name="parentName" type="text" autocomplete="name" maxlength="80" required aria-describedby="parentNameError">
+                <p class="field-error" id="parentNameError"></p>
+              </div>
+              <div class="field">
+                <label for="learnerName">Learner's name <span aria-hidden="true">*</span></label>
+                <input id="learnerName" name="learnerName" type="text" maxlength="80" required aria-describedby="learnerNameError">
+                <p class="field-error" id="learnerNameError"></p>
+              </div>
+              <div class="field">
+                <label for="gradeLevel">Grade level <span aria-hidden="true">*</span></label>
+                <select id="gradeLevel" name="gradeLevel" required aria-describedby="gradeLevelError">
+                  <option value="">Select a grade level</option>
+                  <option>Kindergarten</option>
+                  <option>Grade 1</option>
+                  <option>Grade 2</option>
+                  <option>Grade 3</option>
+                  <option>Grade 4</option>
+                  <option>Grade 5</option>
+                  <option>Grade 6</option>
+                </select>
+                <p class="field-error" id="gradeLevelError"></p>
+              </div>
+              <div class="field">
+                <label for="contact">Mobile number or email <span aria-hidden="true">*</span></label>
+                <input id="contact" name="contact" type="text" inputmode="email" autocomplete="email" maxlength="80" placeholder="09XX XXX XXXX or name@email.com" required aria-describedby="contactError contactHint">
+                <p class="field-hint" id="contactHint">Used only to reply to this inquiry.</p>
+                <p class="field-error" id="contactError"></p>
+              </div>
+              <div class="field field-full">
+                <label for="question">Question for the school office <span class="optional">Optional</span></label>
+                <textarea id="question" name="question" rows="3" maxlength="240" placeholder="Ask about requirements, schedules or fees"></textarea>
+              </div>
+            </div>
+            <div class="form-foot">
+              <p class="fine">No information leaves this page.</p>
+              <button class="btn btn-primary" type="submit">Create inquiry preview</button>
+            </div>
+            <noscript><p class="caption">Enable JavaScript to try the inquiry preview.</p></noscript>
+          </form>
+
+          <div class="result" id="inquiryResult" role="status" aria-live="polite" tabindex="-1" hidden>
+            <div class="result-head">
+              <span class="result-mark" aria-hidden="true"></span>
+              <div>
+                <p class="result-kicker">Sample inquiry</p>
+                <h3>Preview ready for the school office</h3>
+              </div>
+            </div>
+            <dl class="result-list">
+              <div><dt>Reference</dt><dd id="resultRef"></dd></div>
+              <div><dt>Learner</dt><dd id="resultLearner"></dd></div>
+              <div><dt>Grade level</dt><dd id="resultGrade"></dd></div>
+              <div><dt>Parent or guardian</dt><dd id="resultParent"></dd></div>
+              <div><dt>Reply to</dt><dd id="resultContact"></dd></div>
+              <div id="resultQuestionRow"><dt>Question</dt><dd id="resultQuestion"></dd></div>
+            </dl>
+            <p class="result-meta" id="resultDate"></p>
+            <p class="result-note">Demo only. Nothing was sent, saved or submitted to the school. This is not a real enrollment application.</p>
+            <button class="btn btn-secondary" type="button" id="resetInquiry">Create another preview</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features" data-reveal>
+      <div class="section-head">
+        <h2>One school website, with tools for parents and the office</h2>
+        <p>The first version should stay focused on the school's real needs: clear information for families and simple content management for staff. Each item below is marked by priority.</p>
+      </div>
+      <div class="feature-group">
+        <h3 class="feature-label">For parents and learners</h3>
+        <ul class="features">
+          <li><img src="assets/icons/book-open.svg" alt="" width="24" height="24"><div><h3>Homepage and school introduction</h3><p>A clear first screen with the school's name, Bulan address, K–6 levels and the next step for parents.</p><span class="note">Essential</span></div></li>
+          <li><img src="assets/icons/clipboard-list.svg" alt="" width="24" height="24"><div><h3>About the school</h3><p>History, mission, vision, core values, facilities and staff, using only details approved by the school.</p><span class="note">Content subject to approval</span></div></li>
+          <li><img src="assets/icons/calendar-days.svg" alt="" width="24" height="24"><div><h3>Academics and calendar</h3><p>Kindergarten and Grades 1–6, learning programs and the school calendar in one place.</p><span class="note">Essential</span></div></li>
+          <li><img src="assets/icons/file-check.svg" alt="" width="24" height="24"><div><h3>Online admission</h3><p>Requirements, enrollment steps, an inquiry form, application status inquiry and admission contacts.</p><span class="note">Online application is recommended</span></div></li>
+          <li><img src="assets/icons/megaphone.svg" alt="" width="24" height="24"><div><h3>News and announcements</h3><p>Activities, achievements, Foundation Day, graduation and important reminders for parents.</p><span class="note">Essential</span></div></li>
+          <li><img src="assets/icons/map-pin.svg" alt="" width="24" height="24"><div><h3>Campus map and contact</h3><p>The address, landline and Google Maps directions so families can find the campus.</p><span class="note">Essential</span></div></li>
+        </ul>
+      </div>
+      <div class="feature-group">
+        <h3 class="feature-label">For the school office</h3>
+        <ul class="features">
+          <li><img src="assets/icons/layout-dashboard.svg" alt="" width="24" height="24"><div><h3>Website management dashboard</h3><p>Manage announcements, upload photos, update admission and academic information, and review enrollment inquiries.</p><span class="note">Essential · Admin only</span></div></li>
+          <li><img src="assets/icons/mail.svg" alt="" width="24" height="24"><div><h3>Inquiry notifications</h3><p>Send new inquiries to the assigned staff member so replies do not wait for someone to check the dashboard.</p><span class="note">Recommended</span></div></li>
+          <li><img src="assets/icons/chart-column.svg" alt="" width="24" height="24"><div><h3>Website activity overview</h3><p>See which pages and updates receive attention, and which admission questions come up most often.</p><span class="note">Optional</span></div></li>
+          <li><img src="assets/icons/image.svg" alt="" width="24" height="24"><div><h3>Photo gallery</h3><p>Organize campus photos and school activities into albums that staff can update without a developer.</p><span class="note">Essential</span></div></li>
+          <li><img src="assets/icons/message-square.svg" alt="" width="24" height="24"><div><h3>Parent portal</h3><p>A future space for school-to-parent updates and messages, after the public site and dashboard are stable.</p><span class="note">Future phase</span></div></li>
+          <li><img src="assets/icons/shield-check.svg" alt="" width="24" height="24"><div><h3>Student information system</h3><p>A future phase for student records and report cards. It is not part of this first proposal.</p><span class="note">Future phase</span></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="journey" data-reveal>
+      <div class="section-head">
+        <h2>A simple path from first search to first day</h2>
+        <p>The website handles the first questions. School staff keep control of admission decisions, requirements and follow-up with each family.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Parent finds the website</h3><p>The school appears with the correct Bulan address, K–6 levels and contact details.</p></li>
+        <li><h3>Parent checks the steps</h3><p>Requirements, enrollment procedure and common questions are easy to read on a phone.</p></li>
+        <li><h3>Parent sends an inquiry</h3><p>The form collects complete details and gives the family a reference to keep.</p></li>
+        <li><h3>Office replies and guides</h3><p>Staff review the inquiry, answer the question and explain what the family should do next.</p></li>
+      </ol>
+      <p class="workflow">One connected workflow: the public website answers the first questions, the inquiry form captures the family's details, and the dashboard helps staff follow up.</p>
+    </section>
+
+    <section class="section" id="scope" data-reveal>
+      <div class="section-head">
+        <h2>Start with the essentials, then grow</h2>
+        <p>With 75 reported learners, a clear website and an easy-to-use dashboard are a sensible first product. A full student information system or online payment can wait for a later phase.</p>
+      </div>
+      <div class="two-up scope">
+        <article class="card">
+          <h3>Proposed first phase</h3>
+          <ul>
+            <li>Responsive website for desktop, tablet and mobile</li>
+            <li>Homepage, about, academics, admission, news and contact sections</li>
+            <li>Enrollment inquiry form with reference numbers and office notification</li>
+            <li>Photo gallery and Google Maps location</li>
+            <li>Admin dashboard for announcements, photos, admission information and inquiries</li>
+            <li>Clear page titles, descriptions and local school information for search</li>
+            <li>Basic analytics, security, testing and deployment</li>
+            <li>Content setup and a short handover session for school staff</li>
+          </ul>
+        </article>
+        <article class="card open">
+          <h3>Details to confirm before the quotation</h3>
+          <ul>
+            <li>Official school logo, brand colors and preferred photographs</li>
+            <li>Current DepEd School ID: 403796 in recent data, 403799 in an older masterlist</li>
+            <li>Exact campus address: Z. Asuncion Street in business listings, Assumption Street in an older DepEd list</li>
+            <li>Current administrator, principal and staff who will manage the site</li>
+            <li>Mission, vision, core values, history and facilities content</li>
+            <li>Tuition and fees, admission requirements and school calendar</li>
+            <li>Official Facebook page, email address and preferred inquiry recipient</li>
+            <li>Domain name, hosting, maintenance and support arrangements</li>
+          </ul>
+        </article>
+      </div>
+      <p class="fine scope-note">A January 2025 public letter names Daisy A. Gratija as school administrator. That is historical information, not confirmation of the current administrator. Tuition, fees, official social media and email were not established in the research.</p>
+    </section>
+
+    <section class="next" data-reveal>
+      <div>
+        <h2>Let's give New Jerusalem School a clearer home online</h2>
+        <p>A short meeting with the school administrator can confirm the official details, the admission process and who will manage the site. From there, I can prepare the final scope, timeline and quotation.</p>
+      </div>
+      <a class="btn" href="mailto:jobelgolde43@gmail.com?subject=New%20Jerusalem%20School%20Website%20Proposal%20-%20Discussion&amp;body=Hello%20Jobel%2C%0A%0AI%20would%20like%20to%20discuss%20the%20website%20proposal%20for%20New%20Jerusalem%20School%2C%20Inc.%20in%20Bulan%2C%20Sorsogon.%0A%0AThank%20you.">Discuss the project</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Prepared and proposed by<strong>Jobel V. Golde</strong>Web programmer, website concept and development proposal</p>
+    <div class="footer-links">
+      <a href="mailto:jobelgolde43@gmail.com?subject=New%20Jerusalem%20School%20Website%20Proposal">jobelgolde43@gmail.com</a>
+      <a href="https://www.facebook.com/jobelGolde" target="_blank" rel="noopener noreferrer">Facebook profile</a>
+    </div>
+  </footer>
+  <p class="fineprint">This document presents a proposed website concept for New Jerusalem School, Inc. in Bulan, Sorsogon. It is not an official school website. Enrollment figures are for SY 2024–2025 from a public DepEd-based school profile, not a verified current count. School ID, address, administration, tuition, official social media and email details must be confirmed with the school before publication. The inquiry form, homepage preview, grade chart and other interface examples are illustrative and do not connect to live enrollment, messaging or student-record services.</p>
+</div>
+</body>
+</html>

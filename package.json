@@ -1,0 +1,17 @@
+{
+  "name": "new-jerusalem-school-website-proposal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website development proposal for New Jerusalem School, Inc. in Bulan, Sorsogon.",
+  "scripts": {
+    "prepare:assets": "node scripts/prepare-assets.mjs",
+    "serve": "python3 -m http.server 4173"
+  },
+  "dependencies": {
+    "motion": "^15.0.3"
+  },
+  "devDependencies": {
+    "@fontsource/instrument-sans": "^5.3.1",
+    "lucide-static": "^1.93.0"
+  }
+}
