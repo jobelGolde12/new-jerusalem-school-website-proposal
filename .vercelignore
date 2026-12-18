@@ -1,5 +1,7 @@
 .claude
 .agents
+.env*
+.vercel
 node_modules
 scripts
 package.json
